@@ -1,0 +1,12 @@
+{
+  "name": "Harsh Sharma — Full-Stack Developer",
+  "short_name": "Harsh Sharma",
+  "description": "Portfolio of Harsh Sharma, a Computer Science undergraduate and full-stack developer building React.js, Node.js and SQL applications.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
